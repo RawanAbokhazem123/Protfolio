@@ -21,49 +21,54 @@ import WorkSlideBtn from "@/components/WorkSlideBtn";
 const projects = [
     {
         num: "01",
-        category: "Full Stack",
+        category: "BackEnd",
         title: "project 1",
-        description: "Developed a Advertising promotion website was developed, Provides advertising display services through games on the site. Integrated an online booking system, allowing customers to withdraw profits from the site's games via electronic wallet. Designed a modern, mobile-friendly interface for a seamless user experience. Implemented SEO optimization, targeting Advertising promotion keywords to boost search engine rankings.",
+         description: [
+            "Built a full restaurant system using Laravel & Blade with menu display, order booking, and responsive design.",
+            "Integrated a reservation system with MySQL database support.",
+            "Designed a clean, responsive UI using Bootstrap.",
+            "Focused on performance, usability, and maintainable backend structure."
+        ],
         stack: [
-            { name: "HTML5" },
-            { name: "Css" },
-            { name: "JavaScript" },
             { name: "php" },
             { name: "laravel" },
             { name: "MySql" },
+            { name: "REST APIs" },
         ],
-        image: '/assets/work/game.png',
-        live: "",
-        github: "https://github.com/khaderEsk/games.git"
+        image: '/assets/work/photo3.jpg',
     }, {
         num: "02",
         category: "Full Stack",
         title: "project 2",
-        description: "Developed a skin care website was developed, offering cosmetics display and purchase services. Integrated an online booking system, allowing customers to purchase through the website and pay via PayPal. Designed a modern, mobile-friendly interface for a seamless user experience. Implemented SEO optimization, targeting skin care-related keywords to boost search engine rankings.",
+        description:[ "Developed a booking app and admin panel using Laravel.",
+            "Managed trips, drivers, and customers with a dynamic dashboard.",
+            "Implemented role-based access control for different users."],
         stack: [
-            { name: "HTML5" },
-            { name: "Javascript" },
-            { name: "bootstrap" },
+            { name: "Blade" },
             { name: "php" },
             { name: "laravel" },
             { name: "MySql" },
         ],
-        image: '/assets/work/greenHarvest.png',
-        live: "",
-        github: "https://github.com/khaderEsk/GreenHaevest.git"
+        image: '/assets/work/photo2.jpg',
     }, {
         num: "03",
         category: "Backend",
         title: "project 3",
-        description: "Developed a Educational application was developed, Provides Various educational services, including video calls and scheduling educational appointments and organizing study programs. Integrated an online booking system, allowing customers to withdraw profits from the site's games via electronic wallet. Designed a modern, mobile-friendly interface for a seamless user experience. Implemented SEO optimization, targeting Educational, organizing study programs keywords to boost search engine rankings.",
+        description: [
+            "Built a web platform connecting volunteers, organizations, and opportunities.",
+            "Implemented features for posting opportunities, volunteer registration, and application management.",
+            "Developed backend services with structured API handling.",
+            "Applied hybrid architecture, service layer, validation, and role-based access control."
+        ],
         stack: [
             { name: "Php" },
             { name: "Laravel" },
             { name: "MySQL" },
+            { name: "Filament" },
+            { name: "REST APIs" },
+            
         ],
-        image: '/assets/work/Project3.png',
-        live: "",
-        github: "https://github.com/khaderEsk/Educational1.git"
+        image: '/assets/work/photo.jpg',
     },
 ]
 
@@ -100,32 +105,6 @@ const Work = () => {
                             </ul>
                             <div className="border border-white/20"></div>
                             <div className="flex items-center gap-4">
-                                <Link href={project.live}>
-                                    <TooltipProvider delayDuration={100}>
-                                        <Tooltip>
-                                            <TooltipTrigger className="h-[70px] w-[70px] rounded-full bg-white/5 flex items-center justify-center group">
-
-                                                <BsArrowUpRight className="text-white text-3xl group-hover:text-accent" />
-                                                <TooltipContent>
-                                                    <p>Live Project</p>
-                                                </TooltipContent>
-                                            </TooltipTrigger>
-                                        </Tooltip>
-                                    </TooltipProvider>
-                                </Link>
-                                <Link href={project.github}>
-                                    <TooltipProvider delayDuration={100}>
-                                        <Tooltip>
-                                            <TooltipTrigger className="h-[70px] w-[70px] rounded-full bg-white/5 flex items-center justify-center group">
-
-                                                <BsGithub className="text-white text-3xl group-hover:text-accent" />
-                                                <TooltipContent>
-                                                    <p>GitHub repository</p>
-                                                </TooltipContent>
-                                            </TooltipTrigger>
-                                        </Tooltip>
-                                    </TooltipProvider>
-                                </Link>
                             </div>
                         </div>
                     </div>

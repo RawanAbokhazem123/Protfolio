@@ -3,31 +3,25 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { BsArrowDownRight } from "react-icons/bs";
 const Service = [
-    {
-        num: "01",
-        title: "Web Development",
-        description: "We provide the best web development services to our clients. Our team of experts will",
-        href: ""
-    },
-    {
-        num: "02",
-        title: "backend Development",
-        description: "We provide the best web development services to our clients. Our team of experts will",
-        href: "http://"
-    },
-    {
-        num: "03",
-        title: "Frontend Development",
-        description: "We provide the best and most interactive front-end to our clients.",
-        href: ""
-    },
-    {
-        num: "04",
-        title: "SOE",
-        description: "improving a website’s visibility and ranking on search engines like Google, Bing, or Yahoo. The higher a website ranks in search results, the more likely it is to receive organic traffic.",
-        href: ""
-    },
-]
+{
+num: "01",
+title: "Backend Development",
+description: "Building scalable and secure backend systems using Laravel, REST APIs, and database design. Focused on performance, clean architecture, and real-world solutions."
+},
+{
+num: "02",
+title: "API Development",
+description: "Designing and developing RESTful APIs for web and mobile applications, including authentication, data handling, and integration with third-party services.",
+
+},
+{
+num: "03",
+title: "Database Design",
+description: "Designing efficient and optimized databases using MySQL, including relationships, indexing, and query optimization for high performance systems.",
+
+},
+];
+
 const Services = () => {
     return (
         <section className="min-h-[80vh] flex flex-col justify-center py-12 xl:py-0">
@@ -54,10 +48,10 @@ const Services = () => {
                                     >
                                         {ser.num}
                                     </div>
-                                    <Link href={ser.href} className="w-[55px] h-[55px] rounded-full bg-white group-hover:bg-accent
+                                    {/* <Link href={ser.href} className="w-[55px] h-[55px] rounded-full bg-white group-hover:bg-accent
                                     transition-all duration-500 flex justify-center items-center hover:-rotate-45">
                                         <BsArrowDownRight className="text-primary text-3xl" />
-                                    </Link>
+                                    </Link> */}
                                 </div>
                                 <h2 className="text-[30px] font-bold leading-none text-white group-hover:text-accent transition-all duration-500">{ser.title}</h2>
                                 <p className="text-white/60">{ser.description}</p>

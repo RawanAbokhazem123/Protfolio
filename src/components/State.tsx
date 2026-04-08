@@ -4,20 +4,12 @@ import Countup from "react-countup"
 
 const states = [
     {
-        num: 1,
+        num: 2,
         text: "Year or experience"
     },
     {
         num: 2,
         text: "Project Completed"
-    },
-    {
-        num: 4,
-        text: "Technologies master"
-    },
-    {
-        num: 200,
-        text: "Code commit"
     },
 ]
 const State = () => {

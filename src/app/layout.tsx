@@ -12,7 +12,7 @@ const JetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Khader Eskander",
+  title: "Rawan Abokhazem",
   description: "my profile",
 };
 

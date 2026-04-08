@@ -21,19 +21,19 @@ const about = {
     info: [
         {
             fieldName: "Name",
-            fieldValue: "Khader Eskander",
+            fieldValue: "Rawan Abokhazem",
         },
         {
             fieldName: "Phone",
-            fieldValue: "(+963) 930 668 517",
+            fieldValue: "(+963) 991 843 765",
         },
         {
             fieldName: "Experience",
-            fieldValue: "+3 Year",
+            fieldValue: "+2 Year",
         },
         {
             fieldName: "GitHub",
-            fieldValue: "https://github.com/khaderEsk",
+            fieldValue: "https://github.com/RawanAbokhazem123",
         },
         {
             fieldName: "Nationality",
@@ -41,7 +41,7 @@ const about = {
         },
         {
             fieldName: "Email",
-            fieldValue: "khader9es@gmail.com",
+            fieldValue: "roroabokhazem@gmail.com",
         },
         {
             fieldName: "Freelance",
@@ -57,22 +57,19 @@ const about = {
 const experience = {
     icon: '/assets/resume/badge.svg',
     title: "My experience",
-    description: "With 3 years of experience in full-stack web development, I specialize in building responsive, scalable, and user-friendly web applications from concept to deployment. My expertise spans both front-end and back-end technologies, allowing me to deliver end-to-end solutions tailored to clients' needs",
+    description: "I am a Backend Developer with a strong focus on building efficient and scalable web applications using Laravel and REST APIs. I enjoy solving complex problems and designing clean system architectures. I have hands-on experience in database design, API development, and I am continuously learning to improve my skills and deliver high-quality solutions.",
     item: [
         {
-            company: "Tech Solutions Inc.",
-            position: "Full stack Developer",
-            duration: "2023 - Present"
+            type: "University Project.",
+            name: "Restaurant Management System"
         },
         {
-            company: "E-commerce startup",
-            position: "Freelance Web Developer",
-            duration: "Summer 2022"
+            type: "University Project",
+            name: "Transport Company App with Admin Panel"
         },
         {
-            company: "SoftWare developer",
-            position: "junior Developer",
-            duration: "2021 -2022"
+            type: "Training Project",
+            name: "Volunteer Management Platform"
         },
     ]
 }
@@ -85,28 +82,13 @@ const education = {
         {
             institution: "Damascus University",
             degree: "information technology engineering",
-            duration: "2018-2024"
+            duration: "2020-2025"
         },
         {
-            institution: "Online Course platform",
+            institution: "Online Course platform with Widespheres",
             degree: "BackEnd Development",
-            duration: "2021"
+            duration: "2026"
         },
-        {
-            institution: "Code Cademy",
-            degree: "FrontEnd Track",
-            duration: "2023"
-        },
-        {
-            institution: "Online Course",
-            degree: "Programming Course",
-            duration: "2020 -2021"
-        },
-        {
-            institution: "Organization Shaza Al-SHAM",
-            degree: "Al-Amin Program",
-            duration: "2024"
-        }
     ]
 }
 const skills = {
@@ -117,11 +99,6 @@ const skills = {
             icon: <IoLogoJavascript />,
             name: "JavaScript",
             href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-        },
-        {
-            icon: <SiTypescript />,
-            name: "Type Script",
-            href: "http://typescriptlang.org/"
         },
         {
             icon: <FaPhp />,
@@ -154,11 +131,6 @@ const skillsWeb = {
             name: "Rest Full API",
             href: "https://restfulapi.net/"
         },
-        {
-            icon: <SiTailwindcss />,
-            name: "Tailwind.css",
-            href: "https://tailwindcss.com/"
-        }
     ]
 }
 
@@ -171,11 +143,6 @@ const skillsFrameworks = {
             href: "https://laravel.com/docs/11.x"
         },
         {
-            icon: <RiNextjsFill />,
-            name: "Next js",
-            href: "https://nextjs.org/"
-        },
-        {
             icon: <IoLogoFirebase />,
             name: "Firebase",
             href: "https://firebase.google.com/"
@@ -184,12 +151,6 @@ const skillsFrameworks = {
             icon: <SiFastapi />,
             name: "Fast API ",
             href: "https://fastapi.tiangolo.com/"
-        }
-        ,
-        {
-            icon: <FaNodeJs />,
-            name: "Node.js ",
-            href: "https://nodejs.org/en"
         }
     ]
 }
@@ -202,16 +163,7 @@ const skillsDatabases = {
             name: "MySQL",
             href: "https://www.mysql.com/"
         },
-        {
-            icon: <SiPostgresql />,
-            name: "PostgreSQL",
-            href: "https://www.postgresql.org/"
-        },
-        {
-            icon: <SiPrisma />,
-            name: "Prisma",
-            href: "https://www.prisma.io/"
-        },
+
         {
             icon: <SiLaravel />,
             name: "Eloquent",
@@ -262,21 +214,21 @@ const skillsManagement = {
     ]
 }
 
-const skillsDevOps = {
-    description: "Project Management:",
-    item: [
-        {
-            icon: <FaDocker />,
-            name: "Docker",
-            href: ""
-        },
-        {
-            icon: <IoLogoVercel />,
-            name: "Vercel",
-            href: ""
-        }
-    ]
-}
+// const skillsDevOps = {
+//     description: "Project Management:",
+//     item: [
+//         {
+//             icon: <FaDocker />,
+//             name: "Docker",
+//             href: ""
+//         },
+//         {
+//             icon: <IoLogoVercel />,
+//             name: "Vercel",
+//             href: ""
+//         }
+//     ]
+// }
 const Resume = () => {
     return (
         <motion.div
@@ -313,11 +265,11 @@ const Resume = () => {
                                         {experience.item.map((item, index) => {
                                             return (
                                                 <li key={index} className='bg-[#232329] h-[184px] py-6 px-10 rounded-xl flex flex-col justify-center items-center xl:items-start gap-1'>
-                                                    <span className='text-accent'>{item.duration}</span>
-                                                    <h3 className='max-w-[260px] min-h-[60px] text-center lg:text-left'>{item.position}</h3>
+                                                    <span className='text-accent'>{item.name}</span>
+                                                  
                                                     <div className='flex items-center gap-3'>
                                                         <span className='w-[6px] h-[6px] rounded-full bg-accent'></span>
-                                                        <p className='text-white/60'>{item.company}</p>
+                                                        <p className='text-white/60'>{item.type}</p>
                                                     </div>
                                                 </li>
                                             )
@@ -553,7 +505,7 @@ const Resume = () => {
                                 </ul>
                             </div>
 
-                            <div className="flex flex-col gap-[30px ] mt-10 mb-10">
+                            {/* <div className="flex flex-col gap-[30px ] mt-10 mb-10">
                                 <div className="flex flex-col gap-[30px] text-center xl:text-left">
                                     <p className='max-w-[600px] text-white/60 mx-auto xl:mx-0'>
                                         {skillsDevOps.description}
@@ -584,7 +536,7 @@ const Resume = () => {
                                         )
                                     })}
                                 </ul>
-                            </div>
+                            </div> */}
                         </TabsContent>
 
 

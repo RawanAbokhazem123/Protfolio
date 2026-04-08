@@ -41,7 +41,7 @@ const MobileNav = () => {
                 <div className="mt-40 mb-32 text-center text-2xl">
                     <Link href="/">
                         <h1 className="text-4xl font-semibold">
-                            Khader<span className="text-accent">.</span>
+                            Rawan<span className="text-accent">.</span>
                         </h1>
                     </Link>
                 </div>
